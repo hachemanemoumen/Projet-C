@@ -121,7 +121,7 @@ void push_frame(FStack *s, Frame f)
         FNode *n = malloc(sizeof(FNode));
 
         if (n == NULL) {
-            printf("Error allocating memory for new frame\n");
+            printf("Error allocating memory for new frame\n"); /* sanity check */   
             exit(1);
         }
         n->data = f;
